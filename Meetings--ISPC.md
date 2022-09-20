@@ -1,5 +1,6 @@
+# Sprint 0
 Aquí se lleva un registro de las reuniones realizadas del equipo
-## Meet 19/09/2022
+## Daily 19/09/2022
 **Integrantes presentes:**
 * Marco
 * Ernesto
