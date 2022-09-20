@@ -1,4 +1,3 @@
-# Meetings Proyecto 
 Aquí se lleva un registro de las reuniones realizadas del equipo
 ## Meet 19/09/2022
 **Integrantes presentes:**
