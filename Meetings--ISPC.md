@@ -14,3 +14,4 @@ Aquí se lleva un registro de las reuniones realizadas del equipo
 4. Definición de secciones a realizar en el proyecto
 5. Distribución de tareas correspondientes al Sprint 0
 6. Abordamos el desarrollo de la identidad del proyecto
+7. Coordinación de próxima Meet: 28/09/22 21:15
