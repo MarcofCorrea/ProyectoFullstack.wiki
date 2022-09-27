@@ -1,5 +1,5 @@
 # Proyecto Full-Stack ISPC
-## Participantes 
+## Participantes G94
 * [Marco Federico Correa](https://github.com/MarcofCorrea)   - casacorrea50@gmail.com
 * [Mariquena Allosa](https://github.com/mariquenaallosa)     - allosamariquena@gmail.com
 * [Sebastian Martin Tolaba](https://github.com/Martin-91)    - martin_091@hotmail.com
@@ -12,4 +12,4 @@
 * [Pamela Ponce](https://github.com/1pame)                   - pame1ponce@gmail.com
 ## Secciones disponibles
 ### [Definición de Propuestas](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Definici%C3%B3n-de-Propuestas---Grupo-%2394-ISPC)
-### [Meetings - ISPC #94](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Meetings--ISPC)
+### [Sprint 0 - G94](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Meetings--ISPC)
