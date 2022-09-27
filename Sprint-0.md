@@ -1,5 +1,11 @@
-# Sprint 0
-Aquí se lleva un registro de las reuniones realizadas del equipo
+  En esta sección se llevará un registro de las reuniones realizadas como parte del Sprint 0
+
+_FECHA DE INICIO:_ 17/09/2022
+
+_FECHA DE CIERRE:_ 03/10/2022
+
+
+
 ## Daily 19/09/2022
 Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
 
