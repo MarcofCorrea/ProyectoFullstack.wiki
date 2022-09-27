@@ -1,6 +1,9 @@
-Tipo de Reunión: Virtual vía [WhatsApp Messenger](https://www.whatsapp.com/?lang=es)
-Fecha: 12/09/2022
-Temas a tratar: Organización del equipo - Propuestas posibles - Completar documento a entregar para la aprobación del proyecto.
+* Tipo de Reunión: Virtual vía [WhatsApp Messenger](https://www.whatsapp.com/?lang=es)
+* Fecha: 12/09/2022
+* Temas a tratar: Organización del equipo - Propuestas posibles - Completar documento a entregar para la aprobación del proyecto.
+
+
+***
 
 ### Resumen de la reunión
 Desde el módulo Programador FullStack TSDWAD 2022, como actividad se nos pidió que el Scrum Master, en ese momento _Marco Correa_, realice la entrega de un documento. Dicho documento debería contener dos propuestas de que utilicen las siguientes tecnologías:
