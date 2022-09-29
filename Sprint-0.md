@@ -26,9 +26,9 @@ Horario: 19:10pm
 
 ### Resumen de la reunión
 Comienza con la presencia parcial de los integrantes, lo cual nos dificultó un poco a la hora de hacer la distribución de las tareas.
-Se ha realizado un repaso general de modo que todos partamos desde la misma base, también se han definido tareas generales para poder completar el Sprint 0 con la correspondiente distribución de las resposabilidades.
+Se ha realizado un repaso general de modo que todos partamos desde la misma base, también se han definido tareas generales para poder completar el Sprint 0 con la correspondiente distribución de las responsabilidades.
 
-Las vias de comunicación hasta el momento era WhatsApp , pero se ha propuesto impletar otros canales de comunicación que permitan una mejor organización del equipo como ser [Discord](https://discord.com/) o [Slack](https://slack.com/intl/es-ar/)
+Las vías de comunicación hasta el momento era WhatsApp , pero se ha propuesto implementar otros canales de comunicación que permitan una mejor organización del equipo como ser [Discord](https://discord.com/) o [Slack](https://slack.com/intl/es-ar/)
 
 ### Próxima reunión 
 Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
@@ -58,7 +58,7 @@ Horario: 21:10pm
 
 1. Repaso de los avances de las tareas asignadas desde la anterior Meet
 2. Repaso IEEE-830
-3. Difinicipon de Secciones de la Página 
+3. Definición de Secciones de la Página 
 5. Definición de nuevas tareas correspondientes al Sprint 0
 6. Presentación de la identidad 
 
