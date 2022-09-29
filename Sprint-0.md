@@ -48,10 +48,10 @@ Horario: 21:10pm
 
 
 **Participantes:**
-[Marco Federico Correa](https://github.com/MarcofCorrea)
-[Mariquena Allosa](https://github.com/mariquenaallosa)
-[Ernesto Cevasco](https://github.com/Noobuyer)
-[José Righetti](https://github.com/JoseRighetti)
+[Marco Federico Correa](https://github.com/MarcofCorrea) - 
+[Mariquena Allosa](https://github.com/mariquenaallosa) - 
+[Ernesto Cevasco](https://github.com/Noobuyer) - 
+[José Righetti](https://github.com/JoseRighetti) - 
 [Lucas Balduzzi](https://github.com/Lucas-Balduzzi)
 
 ### **Temas abordados**
