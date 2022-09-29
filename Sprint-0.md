@@ -40,16 +40,36 @@ Horario: 21:15pm
 ***
 
 ## Daily 28/09/2022
-Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
+Tipo de reunión: Virtual vía  [Slack](https://slack.com/intl/es-ar/)
 
 Fecha: 28-09-2022
 
-Horario: 21:15pm
+Horario: 21:10pm
 
 
 **Participantes:**
-Sin registrar
+[Marco Federico Correa](https://github.com/MarcofCorrea)
+[Mariquena Allosa](https://github.com/mariquenaallosa)
+[Ernesto Cevasco](https://github.com/Noobuyer)
+[José Righetti](https://github.com/JoseRighetti)
+[Lucas Balduzzi](https://github.com/Lucas-Balduzzi)
+
 ### **Temas abordados**
+
+1. Repaso de los avances de las tareas asignadas desde la anterior Meet
+2. Repaso IEEE-830
+3. Difinicipon de Secciones de la Página 
+5. Definición de nuevas tareas correspondientes al Sprint 0
+6. Presentación de la identidad 
+
+### Resumen de la reunión
+Previo a la reunión se decidió implementar el uso de [Slack](https://slack.com/intl/es-ar/) para una mejor organización del proyecto, si bien algunos integrantes no están muy familiarizados con la plataforma se estuvo probando. Comienza la reunión con presencia parcial del equipo, con algunos que han comunicado que no podrían asistir. 
+
+Se realizó un repaso de los avances que hubieron desde la última reunión , se hizo presentación de la identidad (logo , tipografias, paletas posibles) realizada por Marco. A su vez , hicimos un repaso por lo que es el IEEE-830 para ver detalles y poder subirlo al repositorio. También se realizó un mapa de sitio en conjunto con los presentes, aproximado 
+
+Quedaron como tareas pendientes , cargar las US (Historias de usuario) y las TK (tareas correspondientes a esas US , la carga de el IEEE-830 , Identidad y Mapa de Sitio.
+
+De manera de poder llegar a tiempo con el cierre de Sprint , hemos decidido formar equipos para ocuparse de el contenido y la disposición que se pretende del Sitio Web. 
 
 ### Próxima reunión 
 sin definir
