@@ -71,5 +71,9 @@ Quedaron como tareas pendientes , cargar las US (Historias de usuario) y las TK 
 
 De manera de poder llegar a tiempo con el cierre de Sprint , hemos decidido formar equipos para ocuparse de el contenido y la disposición que se pretende del Sitio Web. 
 
+### **Documentos**
+
+
+
 ### Próxima reunión 
 sin definir
