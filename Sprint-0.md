@@ -79,3 +79,27 @@ De manera de poder llegar a tiempo con el cierre de Sprint , hemos decidido form
 * [Identidad ](https://github.com/MarcofCorrea/ProyectoFullstack/blob/main/Documentaci%C3%B3n/Identidad/El%20anzuelo.pdf)
 ### Próxima reunión 
 sin definir
+
+***
+## Daily 28/09/2022
+Tipo de reunión: Virtual vía  [Slack](https://slack.com/intl/es-ar/)
+
+Fecha: 28-09-2022
+
+Horario: 21:10pm
+
+
+**Participantes:**
+[Marco Federico Correa](https://github.com/MarcofCorrea) - 
+[Mariquena Allosa](https://github.com/mariquenaallosa) - 
+[Ernesto Cevasco](https://github.com/Noobuyer) - 
+[José Righetti](https://github.com/JoseRighetti) - 
+[Lucas Balduzzi](https://github.com/Lucas-Balduzzi)
+
+### **Temas abordados**
+
+1. Repaso de los avances de las tareas asignadas desde la anterior Meet
+2. Repaso IEEE-830
+3. Definición de Secciones de la Página 
+5. Definición de nuevas tareas correspondientes al Sprint 0
+6. Presentación de la identidad 
