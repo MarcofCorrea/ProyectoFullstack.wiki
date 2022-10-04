@@ -81,6 +81,6 @@ De manera de poder llegar a tiempo con el cierre de Sprint , hemos decidido form
 sin definir
 
 ***
-## Sprint Retrospective
+# Sprint Retrospective
 
  
