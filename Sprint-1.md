@@ -1,4 +1,4 @@
- En esta sección se llevará un registro de las reuniones realizadas como parte del Sprint 0
+ En esta sección se llevará un registro de las reuniones realizadas como parte del Sprint 1
 
 _FECHA DE INICIO:_ 03/10/2022
 
