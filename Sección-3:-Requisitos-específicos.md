@@ -178,7 +178,7 @@ información
 | Calendario | **Inicio: 17/09/2022 - Cierre: 28/09/2022**|
 | Inconvenientes | Falta de participación/comunicación en el equipo |
 
-#### Sprint 0 
+
 | N° de sprint | 01 |
 | --- | --- |
 |Sprint Backlog |  |
