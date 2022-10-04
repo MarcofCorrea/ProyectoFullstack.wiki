@@ -1,3 +1,14 @@
+## Tabla de contenidos  
+* [Introducción](#Introducción)  
+  - [Propósito](#Propósito) 
+  - [Alcance](#Alcance) 
+  - [Personal-involucrado](#Personal-involucrado) 
+  - [Referencias](#Referencias) 
+  - [Resumen](#Resumen) 
+ 
+   
+
+
 ##  Introducción
 Este documento es una Especificación de Requisitos de Software (ERS) para el Sistema de Información para la gestión de procesos y control de un sitio de subastas. Esta especificación se ha estructurado basándose en las directrices dadas por el estándar IEEE Práctica Recomendada para Especificaciones de Requisitos de Software ANSI/IEEE 830, 1998.
 
