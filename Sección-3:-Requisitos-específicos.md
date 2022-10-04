@@ -81,11 +81,11 @@
 
 
 ### Product Backlog
-* #US01. Como visitante quiero ingresar a una página atractiva para poder disfrutarla
+* [#US01](https://github.com/MarcofCorrea/ProyectoFullstack/issues/73). Como visitante quiero ingresar a una página atractiva para poder disfrutarla
    - #TK01 Definir identidad
    - #TK02 Definir secciones(Inicio , Blog , Calendario de eventos , Calendario de pesca , Foro , Sector de ventas , Perfil , Documentación necesaria, clima)
    - #TK03 Definir mapa de sitio
-* #US02. Como visitante quiero ingresar a una página principal que esté dividida en
+* [#US02](https://github.com/MarcofCorrea/ProyectoFullstack/issues/72). Como visitante quiero ingresar a una página principal que esté dividida en
 secciones para poder encontrar todo el contenido fácilmente.
   - #TK04 Definir maquetas visuales/bocetos Home
   - #TK05 Definir maquetas visuales/bocetos Shop
@@ -95,17 +95,17 @@ secciones para poder encontrar todo el contenido fácilmente.
   - #TK09 Definir maquetas visuales/bocetos Calendario de pesca deportiva
   - #TK10 Definir maquetas visuales/bocetos Calendario de pesca por ciudad
 
-* #US03. Como visitante quiero disponer de documentación necesaria para la pesca según mi zona
+* [#US03](https://github.com/MarcofCorrea/ProyectoFullstack/issues/74). Como visitante quiero disponer de documentación necesaria para la pesca según mi zona
   - #TK11 Crear archivo de la página principal
   - #TK12 Crear secciones
   - #TK13 Crear navbar con los componentes necesarios
   - #TK14 Filtrar documentación según zona de pesca
   - #TK15 Embeber de sitios oficiales
 
-* #US04. Como visitante quiero tener una sección en donde pueda ver el clima , estado de la marea y velocidad del viento en cierta región
+* [#US04](https://github.com/MarcofCorrea/ProyectoFullstack/issues/75). Como visitante quiero tener una sección en donde pueda ver el clima , estado de la marea y velocidad del viento en cierta región
   - #TK16 incorporar información de clima
 
-* #US05. Como visitante quiero poder registrarme para poder acceder a los beneficios de ser usuario registrado
+* [#US05](https://github.com/MarcofCorrea/ProyectoFullstack/issues/76). Como visitante quiero poder registrarme para poder acceder a los beneficios de ser usuario registrado
   - #TK17 Añadir a la navbar botón para registro
   - #TK18 Añadir a la navbar botón para iniciar sesión
   - #TK19 Definir datos que se requerirán para el registro( email , nombre , contraseña, nombre de usuario, fecha de nacimiento)
@@ -113,28 +113,28 @@ secciones para poder encontrar todo el contenido fácilmente.
   - #TK21 Crear formulario de registro
   - #TK22 Crear página de Inicio de Sesión
 
-* #US06. Como usuario registrado quiero tener la posibilidad de recuperar mi contraseña para volver a ingresar a la web
+* [#US06](https://github.com/MarcofCorrea/ProyectoFullstack/issues/77). Como usuario registrado quiero tener la posibilidad de recuperar mi contraseña para volver a ingresar a la web
   - #TK23 Añadir “Olvidaste tu contraseña?”
   - #TK24 Crear página para ingresar correo y poder hacer la recuperación
 de contraseña
 
-* #US07. Como usuario registrado quiero disponer de un perfil en donde pueda ver mi
+* [#US07](https://github.com/MarcofCorrea/ProyectoFullstack/issues/78). Como usuario registrado quiero disponer de un perfil en donde pueda ver mi
 información
   - #TK25 Definir datos requeridos para el perfil (nombre, apellido, localidad, tipo de pescador, acerca de mí, intereses)
   - #TK26 Crear sección de perfil
 
-* #US08. Como usuario registrado quiero poder actualizar mis datos para que la comunidad me conozca
+* [#US08](https://github.com/MarcofCorrea/ProyectoFullstack/issues/79). Como usuario registrado quiero poder actualizar mis datos para que la comunidad me conozca
   - #TK27 CRUD usuario
   - #TK28 Añadir opción de editar en sección perfil
   - #TK29 Añadir opción de eliminar en sección perfil
 
-* #US09. Como usuario registrado quiero poder acceder al foro para poder interactuar con la comunidad
+* [#US09](https://github.com/MarcofCorrea/ProyectoFullstack/issues/80). Como usuario registrado quiero poder acceder al foro para poder interactuar con la comunidad
   - #TK30 Definir si el foro tendrá secciones , etiquetas o filtros
   - #TK31 Crear sección Foro
   - #TK32 CRUD de temas del foro
   - #TK33 Sistema de comentarios
 
-* #US10. Como usuario registrado quiero poder enviar mensajes al foro
+* [#US10](https://github.com/MarcofCorrea/ProyectoFullstack/issues/81). Como usuario registrado quiero poder enviar mensajes al foro
   - #TK34 Verificar que es usuario registrado
   - #TK35 Generar vista de usuario registrado
   - #TK36 Mensajes generales
@@ -142,26 +142,26 @@ información
   - #TK38 Añadir opción de eliminar mensajes propios
   - #TK39 Añadir opción de generar nuevo hilo
 
-* #US11. Como usuario registrado y como visitante quiero poder informar acerca de eventos de pesca deportiva a los administradores y editores.
+* [#US11](https://github.com/MarcofCorrea/ProyectoFullstack/issues/82). Como usuario registrado y como visitante quiero poder informar acerca de eventos de pesca deportiva a los administradores y editores.
   - #TK40 Definir datos para contacto por eventos ( nombre del evento ,localidad, organizadores , email de contacto , fecha , costo , etc)
   - #TK41 Crear formulario de contacto
 
 
-* #US12. Como usuario registrado quiero recibir un resumen semanal
+* [#US12](https://github.com/MarcofCorrea/ProyectoFullstack/issues/83). Como usuario registrado quiero recibir un resumen semanal
   - #TK42 Agregar sección para recibir información al correo
   - #TK43 Filtrar información semanal importante para usuarios registrados
 
-* #US13. Como usuario registrado quiero recibir notificaciones sobre eventos cerca de mi zona
+* [#US13](https://github.com/MarcofCorrea/ProyectoFullstack/issues/84). Como usuario registrado quiero recibir notificaciones sobre eventos cerca de mi zona
   - #TK44 Filtrar eventos por zona
   - #TK45 Filtrar usuarios por zona
 
-* #US14. Como editor quiero tener la posibilidad de generar contenido para el blog de manera rápida 
+* [#US14](https://github.com/MarcofCorrea/ProyectoFullstack/issues/85). Como editor quiero tener la posibilidad de generar contenido para el blog de manera rápida 
   - #TK46 Generar vista de editor logueado
   - #TK47 Añadir opción de eliminar artículo
   - #TK48 Añadir opción de crear artículo
   - #TK49 Añadir opción de editar artículo
 
-* #US15. Como editor quiero tener la posibilidad de crear eventos nuevos
+* [#US15](https://github.com/MarcofCorrea/ProyectoFullstack/issues/86). Como editor quiero tener la posibilidad de crear eventos nuevos
   - #TK50 Definir datos para registrar evento ( nombre del evento ,localidad, organizadores , email de contacto , fecha , costo , etc)
   - #TK51 Crear sección eventos
   - #TK52 Generar vision de editor
