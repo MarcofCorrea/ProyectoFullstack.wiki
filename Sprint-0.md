@@ -74,6 +74,8 @@ De manera de poder llegar a tiempo con el cierre de Sprint , hemos decidido form
 ### **Documentos**
 
 * [Distribución de tareas](https://github.com/MarcofCorrea/ProyectoFullstack/blob/main/Documentaci%C3%B3n/Distribucion%20de%20tareas%20-%20Sprint%200%20.pdf)
-
+* [IEEE-830](https://github.com/MarcofCorrea/ProyectoFullstack/blob/main/Documentaci%C3%B3n/ERS_IEEE830.pdf)
+* [Mapa de Sitio](https://github.com/MarcofCorrea/ProyectoFullstack/blob/main/Documentaci%C3%B3n/Mapa%20de%20sitio%20-%20El%20anzuelo%20.pdf) - realizado en LucidChart.
+* [Identidad ](https://github.com/MarcofCorrea/ProyectoFullstack/blob/main/Documentaci%C3%B3n/Identidad/El%20anzuelo.pdf)
 ### Próxima reunión 
 sin definir
