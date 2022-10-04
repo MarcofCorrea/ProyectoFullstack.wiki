@@ -1,6 +1,6 @@
 ## Tabla de contenidos  
-* [Perspectiva-del-producto](#Perspectiva-del-producto)  
-* [Características-de-los-usuarios](#Características-de-los-usuarios) 
+* [Perspectiva del producto](#Perspectiva-del-producto)  
+* [Características de los usuarios](#Características-de-los-usuarios) 
 * [Restricciones](#Restricciones)
 
 ### Perspectiva del producto
