@@ -2,7 +2,7 @@
 * [Introducción](#Introducción)  
   - [Propósito](#Propósito) 
   - [Alcance](#Alcance) 
-  - [Personal-involucrado](#Personal-involucrado) 
+  - [Personal involucrado](#Personal-involucrado) 
   - [Referencias](#Referencias) 
   - [Resumen](#Resumen) 
  
