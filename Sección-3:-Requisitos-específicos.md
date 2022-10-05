@@ -103,12 +103,17 @@ secciones para poder encontrar todo el contenido fácilmente.
   - #TK09 Definir maquetas visuales/bocetos Calendario de pesca deportiva
   - #TK10 Definir maquetas visuales/bocetos Calendario de pesca por ciudad
 
-* [#US03](https://github.com/MarcofCorrea/ProyectoFullstack/issues/74). Como visitante quiero disponer de documentación necesaria para la pesca según mi zona
-  - #TK11 Crear archivo de la página principal
-  - #TK12 Crear secciones
-  - #TK13 Crear navbar con los componentes necesarios
-  - #TK14 Filtrar documentación según zona de pesca
-  - #TK15 Embeber de sitios oficiales
+* [#US03](https://github.com/MarcofCorrea/ProyectoFullstack/issues/74). Como visitante quiero disponer de una pagina de inicio donde tenga un resumen de todo el contenido del portal para tener una mejor experiencia visual
+  - #TK11 Crear archivo head 
+  - #TK12 Crear archivo nav
+  - #TK13 Crear archivo slide
+  - #TK14 crear archivo sección resumen resumen clima / calendarios
+  - #TK15 crear archivo sección newsletter 
+  - #TK56 Crear archivo sección resumen E-shop
+  - #TK57 crear archivo sección resumen Foro
+  - #TK58 crear archivo sección resumen Blog
+  - #TK59 crear archivo sección resumen Footer
+
 
 * [#US04](https://github.com/MarcofCorrea/ProyectoFullstack/issues/75). Como visitante quiero tener una sección en donde pueda ver el clima , estado de la marea y velocidad del viento en cierta región
   - #TK16 incorporar información de clima
