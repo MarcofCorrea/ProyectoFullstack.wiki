@@ -103,7 +103,7 @@ secciones para poder encontrar todo el contenido fácilmente.
   - #TK09 Definir maquetas visuales/bocetos Calendario de pesca deportiva
   - #TK10 Definir maquetas visuales/bocetos Calendario de pesca por ciudad
 
-* [#US03](https://github.com/MarcofCorrea/ProyectoFullstack/issues/74). Como visitante quiero disponer de una pagina de inicio donde tenga un resumen de todo el contenido del portal para tener una mejor experiencia visual
+* [#US03](https://github.com/MarcofCorrea/ProyectoFullstack/issues/74). Como visitante quiero disponer de una pagina de inicio donde tenga un resumen de todo el contenido del portal para tener una mejor experiencia visual.
   - #TK11 Crear archivo head 
   - #TK12 Crear archivo nav
   - #TK13 Crear archivo slide
