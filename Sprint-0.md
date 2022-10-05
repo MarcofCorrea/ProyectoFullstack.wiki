@@ -85,13 +85,18 @@ sin definir
 
 * ¿Que salio bien?
   - Pudimos analizar y detectar situaciones a mejorar como así también aciertos y desaciertos.
+  - Pudimos realizar documentación del proyecto
+  - Predisposición del equipo para ayudar a quienes necesitaran.
 
 * ¿Que podemos mejorar?
   - La colaboración de todo el equipo de trabajo, mayor participacion a la hora de exponer el trabajo realizado.
+  - Los horarios y dias para reunirnos.
+  - Mejorar la explicación de las actividades a realizar.
 
 
 ### Plan de Accion
 
 * Sostener comunicacion a traves de los canales habilitados.
+* Establecer dias y horarios fijos para las reuniones.
 * Mayor participacion en las meet donde se revisa el codigo realizado para subir a Github.
  
