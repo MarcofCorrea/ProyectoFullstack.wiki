@@ -32,7 +32,7 @@ Horario: 11:00am
 
 ***
 
-## Daily
+## Daily 01
 Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
 
 Fecha: 08-10-2022
@@ -47,12 +47,65 @@ Horario: 11:00am
 2. Habilitacipon de nuevas tareas.
 
 ### Resumen de la reunión
-Presentación de maqueta de secciones realizadas, explicación de la metodología de trabajo y distribución de tareas. Además, se establecen reuniones fijas Viernes de 21:30 y Miércoles a las 21:30.
+Presentación de maqueta de secciones realizadas, explicación de la metodología de trabajo y distribución de tareas. Se estableció trabajar en equipos para tener la oportunidad de escribir código en equipo lo cual hace la tarea un poco más agil.
 
 ### Próxima reunión
 Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
 
+Fecha: 12-10-2022
+
+Horario: 21:30pm
+
+***
+## Daily
+Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
+
+Fecha: 12-10-2022
+
+Horario: 21:30am
+
+
+**Participantes:** 
+
+### **Temas abordados**
+1. Resolucion de los pull request hasta el día de la fecha.
+
+### Resumen de la reunión
+
+
+### Próxima reunión
+Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
+
+Fecha: 14-10-2022
+
+Horario: 20:30pm
+
+***
+
+## Daily
+Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
+
 Fecha: 08-10-2022
 
-Horario: 11:00am
+Horario: 20:30pm
+
+
+**Participantes:** 
+
+
+### **Temas abordados**
+1. Revisión de avances 
+2. Hojas de estilo
+
+### Resumen de la reunión
+
+
+### Próxima reunión
+Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
+
+Fecha: 19-10-2022
+
+Horario: 20:00pm
+
+
 
