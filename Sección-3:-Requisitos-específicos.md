@@ -182,6 +182,35 @@ información
   - #TK54 Añadir opción de crear evento
   - #TK55 Añadir opción de editar evento
 
+* [#US16](https://github.com/MarcofCorrea/ProyectoFullstack/issues/93) Como visitante quiero navegar por la sección blog para ver todas las notas
+  - #TK60 añadir archivo html sección BLOG
+  - #TK61 añadir secciones necesarias BLOG
+  - #TK62 añadir archivo css sección BLOG
+
+* [#US17](https://github.com/MarcofCorrea/ProyectoFullstack/issues/94) como visitante quiero ver una sección de calendario para ver las aperturas de pesca y de pesca deportiva
+  - #TK63 añadir archivo html sección clima
+  - #TK64 incorporar calendario gmail seccion clima
+  - #TK65 añadir archivo css sección clima
+ 
+* [#US18](https://github.com/MarcofCorrea/ProyectoFullstack/issues/95) como visitante quiero ver una sección de clima para saber como van a estar las condiciones de pesca
+  - #TK66 añadir archivo html sección foro
+  - #TK67 añadir secciones necesarias foro
+  - #TK68 añadir archivo css sección foro
+
+* [#US19](https://github.com/MarcofCorrea/ProyectoFullstack/issues/96) como visitante quiero ver una sección de foro para poder consultar o sacarme dudas sobre temas de pesca
+  - #TK69 añadir archivo html sección foro
+  - #TK70 añadir secciones necesarias foro
+  - #TK71 añadir archivo css sección foro
+  
+* [#US20](https://github.com/MarcofCorrea/ProyectoFullstack/issues/97) como visitante quiero ver una sección de shop para poder comprar equipamiento, contratar servicios de turismo y guias
+  - #TK69 añadir archivo html sección e-shop
+  - #TK70 añadir secciones necesarias e-shop
+  - #TK71 añadir archivo css sección e-shop
+* [#US21](https://github.com/MarcofCorrea/ProyectoFullstack/issues/98) como visitante quiero tener una sección de contacto para comunicarme con los responsables de la pagina
+  - #TK69 añadir archivo html sección contacto
+  - #TK70 definir información necesaria para formulario de contacto
+  - #TK71 añadir archivo css sección contacto
+
 ### Sprints 
 
 | N° de sprint | 00 |
