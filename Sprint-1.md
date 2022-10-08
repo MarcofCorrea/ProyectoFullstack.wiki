@@ -26,6 +26,6 @@ Presentación de maqueta de Home, explicación de la metodología de trabajo y d
 ### Próxima reunión
 Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
 
-Fecha: 07-10-2022
+Fecha: 08-10-2022
 
-Horario: 21:30pm
+Horario: 11:00am
