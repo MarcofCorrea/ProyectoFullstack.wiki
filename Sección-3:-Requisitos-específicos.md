@@ -223,7 +223,7 @@ información
 
 | N° de sprint | 01 |
 | --- | --- |
-|Sprint Backlog | #US3, #TK11, #TK12, #TK13, #TK14, #TK15,#TK56, #TK57, #TK58, #TK59 (ACTUALIZAR)|
+|Sprint Backlog | #US2, #US3, #US5, #US16, #US17, #US18, #US19, #US20, #US21(ACTUALIZAR)|
 | Responsabilidades | Plasmado en el [project](https://github.com/users/MarcofCorrea/projects/3) | 
 | Calendario | **Inicio: 03/10/2022 - Cierre: 17/10/2022**|
 | Inconvenientes | Falta de participación/comunicación en el equipo |
