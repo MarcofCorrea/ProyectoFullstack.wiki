@@ -8,7 +8,6 @@
 * [José Righetti](https://github.com/JoseRighetti)           - jose13righetti@gmail.com
 * [Juan Sanchez](https://github.com/etexter28)               - sjeq83@gmail.com
 * [Lucas Balduzzi](https://github.com/Lucas-Balduzzi)        - lucasnicolasbalduzzi@gmail.com
-* [Matias Rocca](https://github.com/matirocca1)              - matirocca910@gmail.com
 * [Pamela Ponce](https://github.com/1pame)                   - pame1ponce@gmail.com
 ## Secciones disponibles
 ### [Definición de Propuestas](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Definici%C3%B3n-de-Propuestas---Grupo-%2394-ISPC)
