@@ -203,13 +203,13 @@ información
   - #TK71 añadir archivo css sección foro
   
 * [#US20](https://github.com/MarcofCorrea/ProyectoFullstack/issues/97) como visitante quiero ver una sección de shop para poder comprar equipamiento, contratar servicios de turismo y guias
-  - #TK69 añadir archivo html sección e-shop
-  - #TK70 añadir secciones necesarias e-shop
-  - #TK71 añadir archivo css sección e-shop
+  - #TK72 añadir archivo html sección e-shop
+  - #TK73 añadir secciones necesarias e-shop
+  - #TK74 añadir archivo css sección e-shop
 * [#US21](https://github.com/MarcofCorrea/ProyectoFullstack/issues/98) como visitante quiero tener una sección de contacto para comunicarme con los responsables de la pagina
-  - #TK69 añadir archivo html sección contacto
-  - #TK70 definir información necesaria para formulario de contacto
-  - #TK71 añadir archivo css sección contacto
+  - #TK75 añadir archivo html sección contacto
+  - #TK76 definir información necesaria para formulario de contacto
+  - #TK77 añadir archivo css sección contacto
 
 ### Sprints 
 
