@@ -65,7 +65,7 @@ Fecha: 12-10-2022
 Horario: 21:30am
 
 
-**Participantes:** 
+**Participantes:** [Marco Federico Correa](https://github.com/MarcofCorrea) - [Ernesto Cevasco](https://github.com/Noobuyer) - [Agustina Aime Gordoa](https://github.com/agustina-gordoa) - [José Righetti](https://github.com/JoseRighetti)
 
 ### **Temas abordados**
 1. Resolucion de los pull request hasta el día de la fecha.
