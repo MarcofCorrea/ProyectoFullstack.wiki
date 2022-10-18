@@ -1,4 +1,26 @@
- En esta sección se llevará un registro de las reuniones realizadas como parte del Sprint 1
+- ***Frontend***
+  - Producción de una web del PROYECTO aprobado (mínimo 3 páginas, ej index.html, registro.html, login.html) con estructura HTML, semántica y estilos CSS. (No es plantilla mockup, ni imagen)
+
+  - Validar Navegabilidad - Links funcionales. Responsive
+
+  - Aplicar BOOTSTRAP
+
+- ***Backend*** 
+  - Modelado de DB. DER, Modelo Relacional. 
+
+     - Crear el modelo conceptual (DER). 
+
+     - Crear el modelo lógico (modelo relacional) a partir del DER creado previamente. Es decir, llevarlo a tablas. En este punto deben realizar también la normalización (mínimo 3ra forma normal). Pueden usar MySQL Workbench como gestor de base de datos y MySQL como motor de base de datos u los que hubieran trabajado en el cuatrimestre anterior.
+
+     - Crear la base de datos, para presentar en el SPRINT 2. (si trabajan con MySQL Workbench se puede crear la base de datos a partir del modelo relacional y luego generar automáticamente el script de la base de datos. La extensión del script de la base de datos debe ser *.sql)
+
+  - Abstracción y Modularización en MVC (consultar los videos del Módulo Programador Full Stack - Backend: Libro de Introducción a la programación en python):
+     - En relación a la Abstracción, deben:
+     - En primer lugar crear el Diagrama de Clases (modelo de objetos). Pueden usar como herramienta también https://app.diagrams.net/
+     - En segundo lugar, la construcción de las clases utilizando el lenguaje de programación en Python. Hay videos explicativos en el apartado de Backend.
+
+
+En esta sección se llevará un registro de las reuniones realizadas como parte del Sprint 1
 
 _FECHA DE INICIO:_ 03/10/2022
 
