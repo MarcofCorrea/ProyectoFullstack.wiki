@@ -10,6 +10,9 @@
 
 _Entregable en GitHub para valorar rama main con 3 carpetas: front, Back y documentación._
 
+_FECHA DE INICIO:_ 17/10/2022
+
+_FECHA DE CIERRE:_ 14/11/2022
 
 ## Sprint Planning 
 Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
