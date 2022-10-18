@@ -70,42 +70,22 @@ Horario: 21:30am
 ### **Temas abordados**
 1. Resolucion de los pull request hasta el día de la fecha.
 
-### Resumen de la reunión
 
-
-### Próxima reunión
-Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
-
-Fecha: 14-10-2022
-
-Horario: 20:30pm
 
 ***
 
-## Daily
-Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
+Sprint Retrospective
+¿Que salio bien?
 
-Fecha: 08-10-2022
+Pudimos analizar y detectar situaciones a mejorar como así también aciertos y desaciertos.
+Pudimos completar el sprint en tiempo y forma.
+Se cumplieron las reuniones pactadas.
 
-Horario: 20:30pm
+¿Que podemos mejorar?
 
+La colaboración de todo el equipo de trabajo, mayor participacion a la hora de trabajr en equipo.
+Mejorar la explicación de las actividades a realizar.
 
-**Participantes:** 
-
-
-### **Temas abordados**
-1. Revisión de avances 
-2. Hojas de estilo
-
-### Resumen de la reunión
-
-
-### Próxima reunión
-Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
-
-Fecha: 19-10-2022
-
-Horario: 20:00pm
-
-
-
+Plan de Accion
+Sostener comunicacion a traves de los canales habilitados.
+Mayor participacion en las meet donde se revisa el codigo realizado para subir a Github.
