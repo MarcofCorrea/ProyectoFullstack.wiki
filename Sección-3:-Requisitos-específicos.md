@@ -223,7 +223,14 @@ información
 
 | N° de sprint | 01 |
 | --- | --- |
-|Sprint Backlog | #US2, #US3, #US5, #US16, #US17, #US18, #US19, #US20, #US21(ACTUALIZAR)|
+|Sprint Backlog | #US2, #US3, #US5, #US16, #US17, #US18, #US19, #US20, #US21|
 | Responsabilidades | Plasmado en el [project](https://github.com/users/MarcofCorrea/projects/3) | 
 | Calendario | **Inicio: 03/10/2022 - Cierre: 17/10/2022**|
+| Inconvenientes | Falta de participación/comunicación en el equipo |
+
+| N° de sprint | 02 |
+| --- | --- |
+|Sprint Backlog | #US06, #US09, #US10 |
+| Responsabilidades | Plasmado en el [project](https://github.com/users/MarcofCorrea/projects/3) | 
+| Calendario | **Inicio: 17/10/2022 - Cierre: 14/11/2022**|
 | Inconvenientes | Falta de participación/comunicación en el equipo |
