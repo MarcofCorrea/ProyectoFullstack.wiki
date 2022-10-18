@@ -74,18 +74,16 @@ Horario: 21:30am
 
 ***
 
-Sprint Retrospective
-¿Que salio bien?
+## Sprint Retrospective
+- ¿Que salio bien?
+  - Pudimos analizar y detectar situaciones a mejorar como así también aciertos y desaciertos.
+  - Pudimos completar el sprint en tiempo y forma.
+  - Se cumplieron las reuniones pactadas.
 
-Pudimos analizar y detectar situaciones a mejorar como así también aciertos y desaciertos.
-Pudimos completar el sprint en tiempo y forma.
-Se cumplieron las reuniones pactadas.
+- ¿Que podemos mejorar?
+  - La colaboración de todo el equipo de trabajo, mayor participacion a la hora de trabajr en equipo.
+  - Mejorar la explicación de las actividades a realizar.
 
-¿Que podemos mejorar?
-
-La colaboración de todo el equipo de trabajo, mayor participacion a la hora de trabajr en equipo.
-Mejorar la explicación de las actividades a realizar.
-
-Plan de Accion
-Sostener comunicacion a traves de los canales habilitados.
-Mayor participacion en las meet donde se revisa el codigo realizado para subir a Github.
+- Plan de Accion
+  - Sostener comunicacion a traves de los canales habilitados.
+  - Mayor participacion en las meet donde se revisa el codigo realizado para subir a Github.
