@@ -14,3 +14,4 @@
 ### [Especificación de Requisito de Software](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Especificaci%C3%B3n-de-requisitos-de-software)
 ### [Sprint 0 - G94](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Sprint-0)
 ### [Sprint 1 - G94](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Sprint-1)
+### [Sprint 2 - G94](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Sprint-2)
