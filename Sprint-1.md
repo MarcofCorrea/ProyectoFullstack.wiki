@@ -57,7 +57,7 @@ Fecha: 12-10-2022
 Horario: 21:30pm
 
 ***
-## Daily
+## Daily02
 Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
 
 Fecha: 12-10-2022
@@ -70,7 +70,8 @@ Horario: 21:30am
 ### **Temas abordados**
 1. Resolucion de los pull request hasta el día de la fecha.
 
-
+### Resumen de la reunión
+Presentación de bootstrap, consultas acerca de las tareas asignadas.
 
 ***
 
