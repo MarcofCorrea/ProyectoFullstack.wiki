@@ -77,13 +77,6 @@ Destinado a todos aquellos interesados en la pesca deportiva y/o turismo cerca d
 | **Responsabilidad**  | Análisis de información, diseño y desarrollo  |
 | Content Cell  | lucasnicolasbalduzzi@gmail.com  |
 
-| **Nombre**| Matias Rocca |
-| :---         |     :---      |
-| **Rol**      | Desarrollador  |
-| **Categoría Profesional**  | Estudiante TSDWAD  |
-| **Responsabilidad**  | Análisis de información, diseño y desarrollo  |
-| Content Cell  | matirocca910@gmail.com  |
-
 | **Nombre**| Pamela Ponca |
 | :---         |     :---      |
 | **Rol**      | Desarrollador  |
