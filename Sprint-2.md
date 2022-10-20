@@ -19,23 +19,28 @@ Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
 
 Fecha: 19-10-2022
 
-Horario: 21:30pm
+Horario: 21:00pm
 
 
-**Participantes:** 
+**Participantes:** [Marco Federico Correa](https://github.com/MarcofCorrea) - [Mariquena Allosa](https://github.com/mariquenaallosa) - [Ernesto Cevasco](https://github.com/Noobuyer) - [José Righetti](https://github.com/JoseRighetti) - [Pamela Ponce](https://github.com/1pame)
 
 ### **Temas abordados**
 1. Presentación Sprint 2.
 2. Distribución de Tareas nuevas.
 
 ### Resumen de la reunión
-
+ En el Sprint 1 nos quedó el diagrama de clases pendientes, el cual se decidió armarlo en conjunto para debatir las funcionalidades que se pretenden del sitio web. Además distribuimos la tarea de la creación del sitio web institucional que se realizará en WordPress para la presentación del equipo y del sitio web realizado en este repositorio. 
+Como requisitos del sitio institucional se definió nombrar al equipo como "Código 94" y además tener una descripción del equipo en general , la presentación de cada uno de los integrantes con su rol correspondiente y una breve explicación del sitio El Anzuelo con alguno Mockups.
+Se establecieron nuevas recomendaciones para trabajar dentro del equipo :
+ - Avisar sobre las secciones que se harán modificaciones para no generar conflictos en el proyecto.
+ - Trabajar en la rama ***develop***
+ - La hoja de estilo styles.css sólo corresponde al archivo index.html , el resto de secciones tiene su propia hoja de estilo.
 
 ### Próxima reunión
 Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
 
-Fecha: 
+Fecha: 21-10-22
 
-Horario: 
+Horario: 21:00
 
 ***
