@@ -44,3 +44,32 @@ Fecha: 21-10-22
 Horario: 21:00
 
 ***
+
+## Daily 01
+Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
+
+Fecha: 26-10-2022
+
+Horario: 11:00am
+
+
+**Participantes:** [Marco Federico Correa](https://github.com/MarcofCorrea) - [Mariquena Allosa](https://github.com/mariquenaallosa) -  [Ernesto Cevasco](https://github.com/Noobuyer) - [Juan Sanchez](https://github.com/etexter28) - [Pamela Ponce](https://github.com/1pame) 
+
+### **Temas abordados**
+1. Presentación de avances de tareas asigandas.
+2. Distribución de nuevas tareas.
+
+### Resumen de la reunión
+Se presentaron las opciones de diagrama de clases, de las cuales nos pareció la más cercana a lo que se espera de la página la siguiente aunque puede sufrir modificaciones a lo largo de la semana. 
+![00](https://user-images.githubusercontent.com/99567012/198165416-7ee2457a-7b82-4ac7-a1d8-cf62415dfb5f.jpeg)
+Teniendo como referencia el diagrama de clases anterior, resolvimos que cada uno de los integrantes deberá trabajar localmente MVC para tomar contacto con el código. 
+En los próximos días se dividirán los archivos correpondientes a subir y se seguirá trabajando con el sitio a realizar en WordPress.
+
+### Próxima reunión
+Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
+
+Fecha: -10-2022
+
+Horario: 21:00pm
+
+***
