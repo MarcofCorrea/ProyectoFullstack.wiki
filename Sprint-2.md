@@ -68,7 +68,44 @@ En los próximos días se dividirán los archivos correpondientes a subir y se s
 ### Próxima reunión
 Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
 
-Fecha: -10-2022
+Fecha: 02-11-2022
+
+Horario: 21:00pm
+
+***
+
+
+## Daily 02
+Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
+
+Fecha: 02-11-2022
+
+Horario: 21:30pm
+
+
+**Participantes:** [Marco Federico Correa](https://github.com/MarcofCorrea) - [Mariquena Allosa](https://github.com/mariquenaallosa) -  [Ernesto Cevasco](https://github.com/Noobuyer) - [Sebastian Martin Tolaba](https://github.com/Martin-91)
+
+### **Temas abordados**
+1. Presentación de avances de tareas asigandas.
+2. Distribución de nuevas tareas.
+3. Avances en sitio institucional
+
+### Resumen de la reunión
+Se hizo una revisión de la devolución del Sprint 1 para ver las cosas que hay que mejorar en el sitio en cuanto al Front
+ - Mejorar responsive del sitio completo
+ - Mejorar sección clima
+ - Respetar la semántica
+ - Poner los formularios dentro de las etiquetas form
+ - Mejorar navegabilidad
+ - Revisar modelo relacional de manera que se encuentre en 3ra forma normal
+ - Describir que hace dentro de cada archivo del MVC 
+ 
+Hay tareas mínimas asginadas en el repositorio , de todas formas se invita a los integrantes del grupo a autoasignarse tareas con las que se sientan cómodos
+
+### Próxima reunión
+Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
+
+Fecha: 07-11-2022
 
 Horario: 21:00pm
 
