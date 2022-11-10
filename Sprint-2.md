@@ -68,7 +68,7 @@ En los próximos días se dividirán los archivos correpondientes a subir y se s
 ### Próxima reunión
 Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
 
-Fecha: 02-11-2022
+Fecha: 09-11-2022
 
 Horario: 21:00pm
 
@@ -110,3 +110,33 @@ Fecha: 07-11-2022
 Horario: 21:00pm
 
 ***
+
+## Daily 03
+Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
+
+Fecha: 09-11-2022
+
+Horario: 21:45pm
+
+
+**Participantes:** [Marco Federico Correa](https://github.com/MarcofCorrea) - [Mariquena Allosa](https://github.com/mariquenaallosa) -  [Ernesto Cevasco](https://github.com/Noobuyer) - [Sebastian Martin Tolaba](https://github.com/Martin-91) - [Agustina Aime Gordoa](https://github.com/agustina-gordoa) - [Juan Sanchez](https://github.com/etexter28) - [Lucas Balduzzi](https://github.com/Lucas-Balduzzi)
+
+### **Temas abordados**
+1. Presentación sitio institucional.
+
+
+### Resumen de la reunión
+Se hizo una revisión del sitio institucional de lo cual llegamos a 
+ - Agregar sección por cada participante
+ - Cada integrante montará su cv en el sitio institucional
+
+Continuar con tareas asignadas y algunas reformas que creamos necesarias antes de hacer el video de presentación
+
+### Próxima reunión
+Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
+
+Fecha: 13-11-2022
+
+Horario: 18:00pm
+
+
