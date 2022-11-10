@@ -68,7 +68,7 @@ En los próximos días se dividirán los archivos correpondientes a subir y se s
 ### Próxima reunión
 Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
 
-Fecha: 09-11-2022
+Fecha: 02-11-2022
 
 Horario: 21:00pm
 
@@ -105,7 +105,7 @@ Hay tareas mínimas asginadas en el repositorio , de todas formas se invita a lo
 ### Próxima reunión
 Tipo de reunión: Virtual vía [Google Meet](https://meet.google.com/)
 
-Fecha: 07-11-2022
+Fecha: 09-11-2022
 
 Horario: 21:00pm
 
