@@ -10,6 +10,7 @@
 * [Lucas Balduzzi](https://github.com/Lucas-Balduzzi)        - lucasnicolasbalduzzi@gmail.com
 * [Pamela Ponce](https://github.com/1pame)                   - pame1ponce@gmail.com
 ## Secciones disponibles
+- [Diagrama de casos de uso](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Diagrama-de-casos-de-uso)
 - [Diagrama de clases](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Diagrama-de-clases)
 - [Diagrama entidad relación](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Diagrama-entidad-relaci%C3%B3n)
 - [Diagrama relacional](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Diagrama-relacional)
