@@ -14,7 +14,6 @@
 - [Diagrama de clases](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Diagrama-de-clases)
 - [Diagrama entidad relación](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Diagrama-entidad-relaci%C3%B3n)
 - [Diagrama relacional](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Diagrama-relacional)
-- [Definición de Propuestas](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Definici%C3%B3n-de-Propuestas---Grupo-%2394-ISPC)
 - [Especificación de Requisito de Software](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Especificaci%C3%B3n-de-requisitos-de-software)
 - [Propuestas G94](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Propuestas---Grupo-%2394-ISPC)
 - [Sprint 0 - G94](https://github.com/MarcofCorrea/ProyectoFullstack/wiki/Sprint-0)
